@@ -1,0 +1,47 @@
+{
+  "version": "1.0",
+  "exportedAt": "2026-06-06T09:11:08.646Z",
+  "data": {
+    "notes": [
+      {
+        "id": "bc919dc1-c93f-4e2c-8211-54090fa8b5b9",
+        "title": "初始化骨架和功能",
+        "content": "背景：本地建立项目，想上传到github。项目已建成。（此时在github已经创建了仓库，并且生成dev分支）\n1.在项目当前目录 git init -b dev\n2.git add .\n3.git commit -m \"init\"\n4.git remote add origin https://github.com/gungun11/tech_xu.git\n5.git push origin dev\n\n前置条件：\n(1)在github中，填上ssh pub。\nssh-keygen -t ed25519 -C \"github邮箱xx\"\n(2)设置梯子代理，针对github的地址\ngit config --global http.https://github.com.proxy\thttp://127.0.0.1:10808  (clash的端口是7890 关注自己梯子的端口)\n(3)若是错误进行删除：\ngit config --global --unset  http.proxy  \ngit config --global --unset https.proxy\n然后重新执行（2）\n(4)此时进行推送到远程dev会出现\n\n为什么配置了ssh还是需要登录？\n\n（5)进行更改远程仓库地址\ngit  remote set-url origin ssh的仓库地址\ngit remote -v 查看远程仓库\n\n",
+        "tags": [
+          "claudecode创建个人博客——try"
+        ],
+        "createdAt": 1780732712949,
+        "updatedAt": 1780732801314
+      }
+    ],
+    "checkins": [
+      {
+        "id": "3786fa64-e0ec-496e-af49-91188b7919cd",
+        "date": "2026-06-06",
+        "content": "feat(wave1): 知识库核心模块 — 笔记CRUD + Markdown编辑器 + 标签系统 + 搜索",
+        "hours": 4,
+        "summary": "feat(wave1): 知识库核心模块 — 笔记CRUD + Markdown编辑器 + 标签系统 + 搜索",
+        "createdAt": 1780735036708
+      }
+    ],
+    "goals": [
+      {
+        "id": "a3349a9d-971c-488a-a89d-3019c32b3ae7",
+        "type": "week",
+        "targetHours": 5,
+        "startDate": "2026-06-06",
+        "endDate": "2026-06-13",
+        "achieved": false,
+        "createdAt": 1780735021995
+      }
+    ],
+    "tags": [
+      {
+        "id": "a7a69f08-051f-4c77-aefe-1d61ee54b738",
+        "name": "claudecode创建个人博客——try",
+        "color": "cyan",
+        "createdAt": 1780732742317
+      }
+    ]
+  }
+}
